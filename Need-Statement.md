@@ -1,6 +1,6 @@
 ### 1. Designers: Abhilash Bhargava , Manish Kumar Jha   
-### 2. Clients: C ShriVaishnavi  
-### 3. Users:  Krutika UV
+### 2. Clients: C Shrivaishnavi  
+### 3. Users:  Krutika U V
 |Sr. | Questions | Answers|
 -|-|-
 |1.|What is your main objective for the excavation bot ? | Dig holes in my garden.|
@@ -70,3 +70,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |2.|It should have replaceable digger head.|
 |3.|It should have suction for stability.|
 |4.|It should have rotatory arms.|
+
+
+|Problem definition version 3|
+|----------------------------|
+Design an excavation bot that digs a hole, scoops mud, works in all weather , is compact and cost efficient. The weight of the bot should be less than 2 Kg and it should run on batteries .It should cost less than 5000 Rupees and it should have a wireless controller. The body of the bot should be black colored.The bot should be compact and work in all weather conditions and also have wheels for portability.
