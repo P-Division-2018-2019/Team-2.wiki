@@ -19,4 +19,25 @@
 |14.|Do you want any decorative feature?|It will be nice if you add some lighting.|
 |15.| Do you want anything else ? |I would like to have a black colored robot.Also, I want it to have wheels for locomotion.
 
+### 1.1 Identify client’s objectives: 
+| Sr. | Objectives |
+-|-
+|1.|Excavation bot must dig a hole|
+|2.|It should scoop mud.|
+|3.|It should work in all weather conditions.|
+|4.|It should be compact.|
+|5.| It must be cost efficient.|
+
+### 1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC) 
+
+| Objectives | Dig hole | scoop mud | Work in all weather conditions | Compact | Cost efficient | Total |
+-|-|-|-|-|-|-
+|Dig hole|*****|1|1|1|1|4|
+|scoop mud|0|*****|1|1|1|3|
+| Work in all weather conditions |0|0|*****|1|1|2|
+| Compact |0|0|0|*****|0|0|
+| Cost efficient |0|0|0|1|*****|1|
+
  
