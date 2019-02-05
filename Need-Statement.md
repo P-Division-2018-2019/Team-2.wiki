@@ -53,6 +53,6 @@ Priority among various objectives is set through a technique called Pair-wise Co
 5.Compact . 
  
  Based on the information gathered through interaction with client,initial survey and completing 1.1 the problem definition is formulated as follows
-|Problem definition version 1|
 |----------------------------|
+|Problem definition version 1|
  
