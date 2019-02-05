@@ -40,4 +40,17 @@ Priority among various objectives is set through a technique called Pair-wise Co
 | Compact |0|0|0|*****|0|0|
 | Cost efficient |0|0|0|1|*****|1|
 
+### Ranking the objectives :-
+   
+1.Dig hole. 
+
+2.Scoop mud. 
+
+3.Work in all weather conditions. 
+
+4.Cost Efficient. 
+
+5.Compact. 
+ 
+ 
  
