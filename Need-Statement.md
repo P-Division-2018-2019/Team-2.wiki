@@ -64,9 +64,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |----------------------------|
 |Design an Excavation bot that digs a hole,scoops mud,works in all weather is impact and cost efficient.The weight of the bot should be less than 2kg and it should run on batteries.It should cost less than 5000 Rupees and have a wireless controller.The body of the bot should be black in colour.|
 
-|1.3 Establish functions|
-|-----------------------|
-|1.It should have wheels for portability.|
-|2.It should have replaceable digger head.|
-|3.It should have suction for stability.|
-|4.it should have rotatory arms.|
+|1.3| Establish functions|
+|---|--------------------|
+|1.|It should have wheels for portability.|
+|2.|It should have replaceable digger head.|
+|3.|It should have suction for stability.|
+|4.|It should have rotatory arms.|
