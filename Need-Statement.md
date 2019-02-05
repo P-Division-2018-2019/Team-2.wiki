@@ -1,0 +1,17 @@
+### 1. Designers: Abhilash Bhargava , Manish Kumar Jha   
+### 2. Clients: C ShriVaishnavi  
+### 3. Users:  Krutika UV
+|Sr. | Questions | Answers|
+-|-|-
+|1.|What is your main objective for the excavation bot ? | Dig holes in my garden.|
+|2.| How much it should dig ?|Not much. I want to dig small holes.|
+|3.| Do you want it to scoop mud away as well ?| Yes , I would like it to do so. |
+|4.| What kind of power supply u want it to run on ?|I leave it to you.|
+|5.|Do you want a cyclic or rotatory mechanism ? |I don’t know.You are the engineer ,use the best one|
+|6.| Do you want any specific material to be used for the body of the robot ?|No . I leave it upto you. |
+|7.| In which type of weather will you use the robot ? | All type of weather conditions. |
+|8.| Do you want the controller to be wired ? |No, wireless controller only |
+|9.| Do you want any specific size or dimensions of the bot ?|Compact and less than 2 kg of weight|
+|10.| What is your budget for the excavation bot ? | Less than 5000 Rupees. |
+|11.| Do you want anything else ? |I would like to have a black colored robot.Also, I want it to have wheels for locomotion.| 
+ 
