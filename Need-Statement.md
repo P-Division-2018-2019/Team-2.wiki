@@ -13,5 +13,8 @@
 |8.| Do you want the controller to be wired ? |No, wireless controller only |
 |9.| Do you want any specific size or dimensions of the bot ?|Compact and less than 2 kg of weight|
 |10.| What is your budget for the excavation bot ? | Less than 5000 Rupees. |
-|11.| Do you want anything else ? |I would like to have a black colored robot.Also, I want it to have wheels for locomotion.| 
+|11.|How much do you want the arm to rotate?|It should rotate 180 degree.|
+|12.|In your opinion what should be the preferable dimension?|I don't have much space it should fit within 30*30 cm^2|
+|13.|What is the soil type of your garden? |Medium textured soil|
+|14.| Do you want anything else ? |I would like to have a black colored robot.Also, I want it to have wheels for locomotion.
  
