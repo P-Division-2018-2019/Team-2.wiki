@@ -50,7 +50,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 4.Cost Efficient. 
 
-5.Compact. 
+5.Compact . 
  
  
  
