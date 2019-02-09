@@ -22,8 +22,8 @@
 ### 1.1 Identify client’s objectives: 
 | Sr. | Objectives |
 -|-
-|1.|Excavation bot must dig a hole|
-|2.|It should scoop mud.|
+|1.|It should have rotatory arm.|
+|2.|It should have wheels for portability.|
 |3.|It should work in all weather conditions.|
 |4.|It should be compact.|
 |5.| It must be cost efficient.|
@@ -32,25 +32,25 @@
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC) 
 
-| Objectives | Dig hole | scoop mud | Work in all weather conditions | Compact | Cost efficient | Total |
+| Objectives |rotatory arm  | wheels for portability | Work in all weather conditions | Compact | Cost efficient | Total |
 -|-|-|-|-|-|-
-|Dig hole|*****|1|1|1|1|4|
-|scoop mud|0|*****|1|1|1|3|
+|rotatory arm|*****|1|1|1|1|4|
+|wheels for portability|0|*****|1|1|1|3|
 | Work in all weather conditions |0|0|*****|1|1|2|
 | Compact |0|0|0|*****|0|0|
 | Cost efficient |0|0|0|1|*****|1|
 
 ### Ranking the objectives :-
    
-1.Dig hole. 
+1.It should have a rotatory arm.
 
-2.Scoop mud. 
+2.It should have wheels for portability. 
 
-3.Work in all weather conditions. 
+3.It should work in all weather conditions. 
 
-4.Cost Efficient. 
+4.It should be cost Efficient. 
 
-5.Compact . 
+5.It should be compact . 
  
  Based on the information gathered through interaction with client,initial survey and completing 1.1 the problem definition is formulated as follows.
 
@@ -66,10 +66,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |1.3| Establish functions|
 |---|--------------------|
-|1.|It should have wheels for portability.|
-|2.|It should have replaceable digger head.|
-|3.|It should have suction for stability.|
-|4.|It should have rotatory arms.|
+|1.|It must dig a hole.|
+|2.|It must scoop out mud .|
+|3.|It should be capable of moving in all directions.|
+|4.|It should be wirelessly controlled.|
 
 
 |Problem definition version 3|
