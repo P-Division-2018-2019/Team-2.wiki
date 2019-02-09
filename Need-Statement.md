@@ -1,4 +1,4 @@
-### 1. Designers: Abhilash Bhargava , Manish Kumar Jha   
+### 1. Designers: Abhilash Bhargava , Manish Kumar Jha  
 ### 2. Clients: C Shrivaishnavi  
 ### 3. Users:  Krutika U V
 |Sr. | Questions | Answers|
