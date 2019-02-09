@@ -66,10 +66,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |1.3| Establish functions|
 |---|--------------------|
-|1.|It must dig a hole.|
-|2.|It must scoop out mud .|
+|1.|It should able to dig a hole.
+|2.|It should be able to scoop out mud .|
 |3.|It should be capable of moving in all directions.|
-|4.|It should be wirelessly controlled.|
+|4.|It should be wireless controlled.|
 
 
 |Problem definition version 3|
