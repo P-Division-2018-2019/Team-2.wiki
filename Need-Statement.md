@@ -57,7 +57,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Problem definition version 1|
 |----------------------------|
-|Design an excavation bot that has a rotatory arm, works in all weather condition and  is compact and cost efficient.It should have a replaceable digger head.|
+|Design an excavation bot that has a rotatory arm, it should consist of wheels for portability,also should work in all weather conditions.It should be compact and cost efficient.|
 
 
 |Problem definition version 2|
