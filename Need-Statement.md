@@ -74,4 +74,5 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Problem definition version 3|
 |----------------------------|
-Design an excavation bot that has rotatory arm,works in all weather condition and is digs a hole, scoops mud, works in all weather condition and is compact and cost efficient.It should have a replaceable digger head.The weight of the bot should be less than 2kg and it should run on batteries.It should cost less than 5000 Rupees and have dimensions less than 30*30*30 cm.It should be able to dig hole,scoop out mud,and is capable of moving in all the directions also it should be wireless controlled.
+Design an excavation bot that has a rotatory arm, works in all weather condition and  is compact and cost efficient.It should have a replaceable digger head.The weight of the bot should be less than 2 Kg and it should run on batteries.
+It should cost less than 5000 Rupees and have dimension less than 30*30*30 cm.It should be able to dig hole ,scoop out mud,and is capable of moving in all direction also it should be wireless controlled.
