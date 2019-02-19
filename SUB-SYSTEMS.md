@@ -1,19 +1,19 @@
 # Selected Design
-As per the score of the PUGH Chart and the justification table, the selected design is design no. 1
+As per the score of the PUGH Chart and the justification table, the selected design is design number 3
 
-# Clustering of Sub-Systems
+# Sub-Systems
 ![](https://github.com/h-division-2018-2019-even/Repo-11/blob/master/glass%20box%203.png)
 
 # List of Sub Systems
-1. User Interface System
-2. Locomotion
+1. User Interface System(CONNECTIVITY)
+2. Locomotion(Movement by wheels)
 3. Excavation
 4. Collection and Storage
 
-# Interaction Between Sub-System
+# Interaction Among the Sub Systems
 
 ## User Interface System
-|User Interface System||Locomotion|Excavation |Collection and Storage|
+|COnnectivity and contol||Locomotion|Excavation |Collection and Dumping|
 |---|----|---|----|----|
 ||Material|0|0|0|
 ||Data|1|1|1|
@@ -24,7 +24,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 * User Interface System to collection system and Storage System (Data)- it sends commands to the collect the soil sample to the collection system.
 
 ## Locomotion
-|Locomotion||User Interface System|Excavation |Collection and Storage|
+|Locomotion|Connectivity and control|Excavation |Collection and Dumping|
 |---|----|---|----|-----|
 ||Material|0|0|0|
 ||Data|1|0|0|
@@ -33,7 +33,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 * Locomotion System and User Interface System (Data)- user interface system commands it to move to the destination location.
 * Locomotion System is in contact with all other subsystems except user interface system.
 ## Excavation
-|Excavation||User Interface System|Locomotion |Collection and storage|
+|Excavation||Connectivity and control|Locomotion |Collection and dumping|
 |---|----|---|----|----|
 ||Material|0|0|0|
 ||Data|1|0|0|
@@ -41,7 +41,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 ||Spatial|0|0|0|
 * Excavation System and User Interface System (Data)- user interface system commands it to move to the destination location.
 ## Collection and Storage
-|Collection and storage||User Interface System|Locomotion |Excavation |
+|Collection and dumping||Connectivity and control|Locomotion |Excavation |
 |---|----|---|----|----|
 ||Material|0|0|0|
 ||Data|1|0|0|
