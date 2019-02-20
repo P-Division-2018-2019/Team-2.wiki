@@ -2,9 +2,9 @@
 As per the score of the PUGH Chart and the justification table, the selected design is design number 3
 
 # Sub-Systems
-![](https://github.com/h-division-2018-2019-even/Repo-11/blob/master/glass%20box%203.png)
-
+![](https://user-images.githubusercontent.com/46956136/53076455-b5ab5280-3515-11e9-9afa-0e7db63ed9fc.png)
 # List of Sub Systems
+
 1. User Interface System(CONNECTIVITY)
 2. Locomotion(Movement by wheels)
 3. Excavation
