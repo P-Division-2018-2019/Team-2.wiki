@@ -24,7 +24,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 * User Interface System to collection system and Storage System (Data)- it sends commands to the collect the soil sample to the collection system.
 
 ## Locomotion
-|Locomotion|Connectivity and control|Excavation |Collection and Dumping|
+|Locomotion||Connectivity and control|Excavation |Collection and Dumping|
 |---|----|---|----|-----|
 ||Material|0|0|0|
 ||Data|1|0|0|
