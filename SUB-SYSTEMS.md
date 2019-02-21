@@ -40,7 +40,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 ||Energy|0|0|0|
 ||Spatial|0|0|0|
 * Excavation System and User Interface System (Data)- user interface system commands it to move to the destination location.
-## Collection and Storage
+## Collection and Dumping
 |Collection and dumping||Connectivity and control|Locomotion |Excavation |
 |---|----|---|----|----|
 ||Material|0|0|0|
