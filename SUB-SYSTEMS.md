@@ -8,7 +8,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 1. User Interface System(CONNECTIVITY)
 2. Locomotion(Movement by wheels)
 3. Excavation
-4. Collection and Storage
+4. Collection and Dumping
 
 # Interaction Among the Sub Systems
 
