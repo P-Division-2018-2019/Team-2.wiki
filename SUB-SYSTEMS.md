@@ -21,7 +21,7 @@ As per the score of the PUGH Chart and the justification table, the selected des
 ||Spatial|0|0|0|
 * User Interface System to Locomotion system (Data)- user interface system sends data in form of commands from the user to the Locomotion system
 * User Interface System to excavation system(Data)- user interface system sends commands to excavate the soil surface to the excavation system.
-* User Interface System to collection system and Storage System (Data)- it sends commands to the collect the soil sample to the collection system.
+* User Interface System to collection system and Dumping System (Data)- it sends commands to the collect the soil sample to the collection system.
 
 ## Locomotion
 |Locomotion||Connectivity and control|Excavation |Collection and Dumping|
