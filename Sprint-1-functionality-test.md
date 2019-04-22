@@ -1,0 +1,1 @@
+Bot moved exactly as per the input of the user. But the app would hang frequently.
