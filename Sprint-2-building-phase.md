@@ -2,8 +2,8 @@ Subsystem : Excavation
 
 Fabrication plan: arms are made with acrylic sheets
 
-Interaction aspect details:a pair of arms are cut out of dimension 15cm*3cm from acrylic sheet of 3mm thickness which was fixed to chassis. The other pair of arm of dimension 12cm*3cm was cut from acrylic sheet of 3mm which was connected to the first arm at one end and scoop at other end. The scoop was made with metal sheet . Its dimensions are 10cm*4cm*4cm. 
-A servo is connected to scoop to move it up and down. Another servo is connected to the base of arm on chassis to move arm up and down. 
+Interaction aspect details:A 15cm*3cm acrylic sheet of 3mm is cut and joined to 12cm*3cm acrylic sheet of 3mm. This forms one side of the arm. There are two such arm sides to form the arm. The end of 15*3cm arm is fixed  to chassis and the end of 12*3cm arm is connected to the scoop. The scoop is made with metal sheet . Its dimensions are 10cm*4cm*4cm. 
+A servo motor is connected to scoop to move it up and down. Another servo motor is connected to the base of arm on chassis to move arm up and down. 
 
 App is built which contains command like
 Scoop up
