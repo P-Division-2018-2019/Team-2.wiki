@@ -16,8 +16,8 @@
 |11.|How much do you want the arm to rotate?|It should rotate 180 degree.|
 |12.|In your opinion what should be the preferable dimension?|I don't have much space it should fit within 30*30 cm^2|
 |13.|What is the soil type of your garden? |Medium textured soil|
-|14.|Do you want any decorative feature?|It will be nice if you add some lighting.|
-|15.| Do you want anything else ? |I would like to have a black colored robot.Also, I want it to have wheels for locomotion.
+|14.|Do you want any decorative feature?|It will be nice if you add some paint.|
+|15.| Do you want anything else ? |I would like to have a black-brown colored robot.Also, I want it to have wheels for locomotion.
 
 ### 1.1 Identify client’s objectives: 
 | Sr. | Objectives |
