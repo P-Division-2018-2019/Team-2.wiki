@@ -12,6 +12,7 @@ App is built which contains command like
 Scoop up
 Scoop down
 Arm up
+Arm down
 
 # code
 ### scoop head operating servo
@@ -59,4 +60,3 @@ else if(blue=='5')
 
   }
 
-Arm down
