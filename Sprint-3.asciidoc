@@ -1,5 +1,4 @@
-# Subsystem: 
-  Drilling
+# Subsystem:  Drilling
 
 # Fabrication: 
   Rack and pinion mechanism mounted on chassis.
