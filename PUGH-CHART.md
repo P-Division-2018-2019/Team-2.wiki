@@ -24,7 +24,7 @@
 |---| --- | --- | --- |
 |1| rotatory arm |-- | It does not consist any rotatory arm |
 |1| wheels for portability | 0 | ----------------------------------------------- |
-|1| work in dry weather conditions | - | Vacuum will take water inside in case of rain |
+|1| work in dry weather conditions | - | Vacuum will take water inside in case of rain(just in case) |
 |1| It should be cost Efficient |-- | Generating vacuum pressure will not be cost effective. |
 |1| compact | + | Mechanism involved is less so it is compact. |
 |2| rotatory arm |              0 |   |
