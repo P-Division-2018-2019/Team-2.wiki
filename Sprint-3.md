@@ -12,6 +12,24 @@ Drill down,
 Rotate.
 
 # code
+### dc motor to drill
+else if(blue=='b')
+{
+   Serial.println("BLUE IS " );
+  Serial.println(blue);
+digitalWrite(52,HIGH);
+digitalWrite(53,LOW);
+}
+else if(blue=='c' )
+{
+   Serial.println("BLUE IS " );
+  Serial.println(blue);
+digitalWrite(52,LOW);
+digitalWrite(53,LOW);
+}
+
+  }
+### rack and pinion operating servo
 else if(blue=='b')
 {
    Serial.println("BLUE IS " );
