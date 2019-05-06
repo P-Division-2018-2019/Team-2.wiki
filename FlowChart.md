@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/46956524/54343845-ad9e8880-4665-11e9-94f3-ae67a9af313c.png)
+https://github.com/P-Division-2018-2019/Team-2/issues/12
