@@ -12,4 +12,51 @@ App is built which contains command like
 Scoop up
 Scoop down
 Arm up
+
+# code
+### scoop head operating servo
+else if(blue=='b')
+{
+   Serial.println("BLUE IS " );
+  Serial.println(blue);
+digitalWrite(52,HIGH);
+digitalWrite(53,LOW);
+}
+else if(blue=='c' )
+{
+   Serial.println("BLUE IS " );
+  Serial.println(blue);
+digitalWrite(52,LOW);
+digitalWrite(53,LOW);
+}
+### arm operating servo
+else if(blue=='5')
+  {
+
+     Serial.println("BLUE IS " );
+  Serial.println(blue);
+    
+    if(pos1<=150)
+    {    
+    pos1 = pos1+10;
+    myservo1.write(pos1);              // tell servo to go to position in variable 'pos'
+    delay(15);
+    } 
+  }
+  
+  else if(blue=='6')
+  {
+     Serial.println("BLUE IS " );
+  Serial.println(blue);
+    if(pos1>=90)
+    {
+      pos1 = pos1-10;
+      myservo1.write(pos1);              // tell servo to go to position in variable 'pos'
+    delay(15);
+     
+  }// waits 15ms for the servo to reach the position
+  }
+
+  }
+
 Arm down
