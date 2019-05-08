@@ -2,7 +2,8 @@
 Locomotion
 
 # Fabrication plan: 
-chassis of dimension 27cm*16cm*13cm
+bot dimension 27cm*16cm*13cm
+chassis dimension 27cm*16cm 
 
 # Interaction aspect details:
 Four wheels are fixed. Two wheels are connected with two dc motors(60 rpm each) with the help of two relays. This is connected to 12V battery. The bluetooth and arduino are given connection. There is a app built which works on bluetooth. It has commands like 
